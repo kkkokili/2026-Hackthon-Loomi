@@ -1,0 +1,8 @@
+{
+  "sleep_time": "22:00",
+  "restricted_apps": [
+    "Firefox.exe"
+  ],
+  "goal": "Finish your MVP",
+  "fragment_reminder_interval": 2
+}
